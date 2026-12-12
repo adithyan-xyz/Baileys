@@ -1,4 +1,4 @@
-<h1><img alt="Baileys logo" src="https://raw.githubusercontent.com/WhiskeySockets/Baileys/refs/heads/master/Media/logo.png" height="75"/></h1>
+<h1><img alt="Xeno Baileys logo" src="https://raw.githubusercontent.com/adithyan-xyz/Baileys/refs/heads/main/Media/logo.png" height="75"/></h1>
 
 # @xenosir/baileys
 
